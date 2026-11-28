@@ -1,0 +1,3 @@
+pip install google-cloud-storage google-cloud-bigquery pandas faker python-dotenv
+pip install dbt-bigquery ruff pytest pre-commit
+pip freeze > requirements.txt

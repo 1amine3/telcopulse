@@ -1,0 +1,9 @@
+.venv/
+data/
+.env
+*.json
+target/
+logs/ 
+dbt_packages/ 
+.terraform/
+*.tfstate*.
