@@ -7,3 +7,4 @@ logs/
 dbt_packages/ 
 .terraform/
 *.tfstate*.
+__pycache__/
