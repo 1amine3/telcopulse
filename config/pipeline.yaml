@@ -1,0 +1,13 @@
+project_id: telcopulse-dev
+region: europe-west1
+landing_bucket: telcopulse-landing-bucket
+datasets:
+  raw: raw
+  curated: curated
+  snapshots: snapshots
+  marts: marts
+sources:
+  - plans
+  - customers
+  - usage
+  - tickets
