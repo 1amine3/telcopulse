@@ -1,0 +1,16 @@
+[
+  {"name": "customer_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "city", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "gender", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "senior_citizen", "type": "BOOLEAN", "mode": "NULLABLE"},
+  {"name": "tenure_months", "type": "INTEGER", "mode": "NULLABLE"},
+  {"name": "contract", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "payment_method", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "plan_code", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "monthly_price_mad", "type": "FLOAT", "mode": "NULLABLE"},
+  {"name": "status", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "last_changed_at", "type": "TIMESTAMP", "mode": "NULLABLE"},
+  {"name": "event_date", "type": "DATE", "mode": "REQUIRED"},
+  {"name": "_ingested_at", "type": "TIMESTAMP", "mode": "REQUIRED"},
+  {"name": "_source_file", "type": "STRING", "mode": "REQUIRED"}
+]

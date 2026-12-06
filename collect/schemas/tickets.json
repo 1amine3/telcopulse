@@ -1,0 +1,12 @@
+[
+  {"name": "ticket_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "customer_id", "type": "STRING", "mode": "REQUIRED"},
+  {"name": "created_at", "type": "TIMESTAMP", "mode": "NULLABLE"},
+  {"name": "channel", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "language", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "category", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "text", "type": "STRING", "mode": "NULLABLE"},
+  {"name": "event_date", "type": "DATE", "mode": "REQUIRED"},
+  {"name": "_ingested_at", "type": "TIMESTAMP", "mode": "REQUIRED"},
+  {"name": "_source_file", "type": "STRING", "mode": "REQUIRED"}
+]
