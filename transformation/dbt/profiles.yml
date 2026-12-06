@@ -1,0 +1,11 @@
+telcopulse:
+  target: dev
+  outputs:
+    dev:
+      type: bigquery
+      method: oauth
+      project: "{{ env_var('GCP_PROJECT') }}"
+      dataset: curated
+      location: europe-west1
+      threads: 4
+      timeout_seconds: 300
