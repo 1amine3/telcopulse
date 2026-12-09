@@ -1,0 +1,11 @@
+version: 2
+
+models:
+  - name: q1_revenue_at_risk_by_city
+    description: "Q1 : Quel revenu mensuel est à risque, par ville ? (clients dont l'usage baisse de plus de 30 % sur 2 semaines)"
+  - name: q2_churn_rate_by_plan
+    description: "Q2 : Quelles offres ont le plus fort taux de résiliation ?"
+  - name: q3_downgrade_churn_impact
+    description: "Q3 : Les clients qui passent à une offre moins chère résilient-ils plus souvent ? (grâce au SCD2)"
+  - name: q4_top_complaint_categories_before_churn
+    description: "Q4 : Quels motifs de plainte précèdent le plus souvent une résiliation ?"

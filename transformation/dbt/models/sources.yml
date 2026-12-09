@@ -5,8 +5,8 @@ sources:
     database: "{{ env_var('GCP_PROJECT') }}"
     schema: raw
     freshness:
-      warn_after: {count: 1, period: day}
-      error_after: {count: 2, period: day}
+      warn_after: {count: 30, period: day}
+      error_after: {count: 60, period: day}
     loaded_at_field: _ingested_at
     tables:
       - name: plans

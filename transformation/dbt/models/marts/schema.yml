@@ -1,0 +1,61 @@
+version: 2
+
+models:
+  - name: dim_customer
+    columns:
+      - name: customer_sk
+        tests: [unique, not_null]
+      - name: customer_id
+        tests: [not_null]
+      - name: status
+        tests:
+          - accepted_values:
+              values: ['active', 'churned']
+      - name: contract_type
+        tests:
+          - accepted_values:
+              values: ['Month-To-Month', 'One Year', 'Two Year']
+
+  - name: dim_plan
+    columns:
+      - name: plan_code
+        tests: [unique, not_null]
+      - name: plan_type
+        tests:
+          - accepted_values:
+              values: ['prepaid', 'postpaid']
+
+  - name: dim_city
+    columns:
+      - name: city_code
+        tests: [unique, not_null]
+
+  - name: dim_date
+    columns:
+      - name: date_key
+        tests: [unique, not_null]
+
+  - name: fct_daily_usage
+    columns:
+      - name: customer_sk
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_customer')
+              field: customer_sk
+      - name: plan_code
+        tests:
+          - relationships:
+              to: ref('dim_plan')
+              field: plan_code
+      - name: city_code
+        tests:
+          - relationships:
+              to: ref('dim_city')
+              field: city_code
+      - name: date_key
+        tests:
+          - not_null
+          - relationships:
+              to: ref('dim_date')
+              field: date_key
