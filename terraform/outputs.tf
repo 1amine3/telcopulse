@@ -8,3 +8,8 @@ output "bigquery_datasets" {
     [for ds in google_bigquery_dataset.dbt_datasets : ds.dataset_id]
   )
 }
+
+output "airflow_uri" {
+  description = "URL de l'interface web Airflow (vide si enable_composer = false)"
+  value       = var.enable_composer ? google_composer_environment.telcopulse[0].config[0].airflow_uri : null
+}
