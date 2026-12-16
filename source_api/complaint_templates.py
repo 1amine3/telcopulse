@@ -1,13 +1,3 @@
-"""Phrases modèles de plaintes clients (darija, français, arabe).
-
-Chaque phrase peut contenir des emplacements remplis au moment du tirage :
-    {ville}   nom de la ville du client (dans l'écriture de la langue)
-    {montant} montant en MAD (10, 20, 50, 100, 200)
-    {jours}   nombre de jours (2 à 7)
-
-Clés de langue : "darija" (arabizi latin + écriture arabe), "fr", "ar" (arabe standard).
-Catégories : reseau, facture, recharge, internet_lent, service_client.
-"""
 
 CITY_NAMES = {
     "Casablanca": {"darija": "Casa", "fr": "Casablanca", "ar": "الدار البيضاء"},
