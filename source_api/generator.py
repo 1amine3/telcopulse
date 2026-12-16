@@ -1,26 +1,3 @@
-"""Générateur quotidien de CDR et de tickets de plaintes pour TelcoPulse.
-
-Pour une date donnée, produit :
-    cdr_YYYY-MM-DD.csv      une ligne par client actif (usage du jour)
-    tickets_YYYY-MM-DD.csv  quelques centaines de plaintes
-
-Hypothèses (à reprendre dans le README) :
-- La base clients (IBM Telco, USA) sert de proxy comportemental. Chaque client
-  reçoit une ville marocaine fixe ; les montants générés sont en MAD.
-- Chaque churner (Churn Label = Yes) quitte l'opérateur à une date fixe
-  comprise dans la fenêtre de simulation. Pendant les CHURN_RAMP_DAYS jours qui
-  précèdent, son usage baisse et ses plaintes augmentent ; après son départ il
-  n'apparaît plus dans les fichiers.
-- Environ DIRTY_RATE des lignes sont volontairement sales (doublons, nulls,
-  montants négatifs) pour être attrapées par les tests dbt.
-
-Le résultat est déterministe : même date + même seed => mêmes fichiers.
-
-Usage :
-    python ingestion/generator.py --date 2026-10-01
-    python ingestion/generator.py --start 2026-10-01 --end 2026-12-31
-"""
-
 from __future__ import annotations
 
 import argparse
